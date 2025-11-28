@@ -1,0 +1,42 @@
+Step 1 — Download
+
+https://www.oracle.com/java/technologies/downloads/
+
+Choose:
+
+Windows x64 Installer (.exe)
+
+Step 2 — Install
+
+Follow:
+1,Next
+2.Accept Agreement
+3.Install
+3.Finish
+
+Step 2 — Set JAVA_HOME
+
+Search Environment Variables Open it.
+
+Under System Variables:
+
+Click New
+
+Variable name: JAVA_HOME
+
+Variable value: your JDK path
+
+Step 3 — Update PATH
+
+Still in System Variables:
+
+Select Path
+
+Click Edit
+
+Add bin file path
+
+Step 4 — Test:
+
+In cammond promp - java -version
+
