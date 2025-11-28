@@ -1,0 +1,47 @@
+STEP 1 — Download Maven
+
+Go to the official Apache Maven download page:
+
+https://maven.apache.org/download.cgi
+
+Under “Binary zip archive”, download:
+
+STEP 2 — Extract Maven
+
+Right-click the downloaded ZIP
+
+Click Extract All
+
+Extract to: C:\Program Files\Apache\Maven
+
+STEP 3 — Set MAVEN_HOME
+
+Open Environment Variables
+
+Go to Advanced - Environment Variables
+
+Under System Variables:
+
+Click New
+
+Variable name: Maven_Home
+
+Variable value: C:\Program Files\Apache\Maven\apache-maven-3.9.x
+
+STEP 4 — Add Maven to PATH
+
+Still in System Variables:
+
+Select Path
+
+Click Edit
+
+Click New
+
+Add: Maven bin file
+
+Verify Maven installation
+
+Open Command Prompt and run:
+
+mvn -version
